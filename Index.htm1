@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramesh Electrician Jaipur</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eef4ff;
+  text-align: center;
+}
+
+header {
+  background: #082c59;
+  color: white;
+  padding: 30px 10px;
+}
+
+h1 { font-size: 30px; }
+
+section {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.service {
+  padding: 12px;
+  margin: 10px;
+  background: #e3efff;
+  border-radius: 10px;
+}
+
+button {
+  background: #0aaf50;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚡ RAMESH ELECTRICIAN</h1>
+<h3>Electrical Services Jaipur</h3>
+<p>पूरे जयपुर में इलेक्ट्रिकल सर्विस</p>
+</header>
+
+<section>
+<h2>हमारी सेवाएँ</h2>
+
+<div class="service">💡 LED Light Fitting</div>
+<div class="service">🏠 House Wiring</div>
+<div class="service">✨ Jhoomar Fitting</div>
+<div class="service">🔌 Switch Board Fitting</div>
+<div class="service">🌀 Fan Fitting</div>
+<div class="service">🏢 New Building Electrical Work</div>
+
+</section>
+
+<section>
+<h2>संपर्क करें</h2>
+<h3>📞 8919001756</h3>
+
+<a href="tel:8919001756">
+<button>Call Now</button>
+</a>
+
+<br><br>
+
+<a href="https://wa.me/918919001756">
+<button>WhatsApp करें</button>
+</a>
+
+<p>📍 Jaipur, Rajasthan</p>
+</section>
+
+<footer>
+<p>© Ramesh Electrician Jaipur</p>
+</footer>
+
+</body>
+</html>
